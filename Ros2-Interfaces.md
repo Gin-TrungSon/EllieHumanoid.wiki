@@ -103,6 +103,7 @@ This Module implements the motion of ellie arms.
 ```bash
 ros2 run ellie_arm start
 ```
+See all [behaviors](https://github.com/Gin-TrungSon/EllieHumanoid/wiki/Ellie-Behaviors)
 ### Service
 ```bash
 # Type: ellie_msgs/srv/String
