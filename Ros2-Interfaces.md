@@ -128,7 +128,7 @@ ros2 service call /save ellie_msgs/srv/String "{request: '<dir>'}"
 
 # Type: ellie_msgs/srv/String
 # Execute the recorded behavior
-ros2 service call /execute_behavior ellie_msgs/service/String "{name: 'behave_hello'}"
+ros2 service call /execute_behavior ellie_msgs/service/String "{request: 'behave_hello'}"
 
 ```
 ### Action
@@ -149,7 +149,7 @@ ros2 action send_goal /goto_joint_position ellie_msgs/action/JointPosition "{id:
 # chain_id : 0 : left_arm , 1 : right_arm
 # postiion : goal position [x,y,z]
 # duration : duration of the motion Implementation in seconds
-ros2 action send_goal /goto_position ellie_msgs/action/ChainPosition "{id: 1, position: [-0.10220375, -0.1802107,  0.36749935], duration: 5}"
+ros2 action send_goal /goto_position ellie_msgs/action/ChainPosition "{chain_id: 1, position: [-0.10220375, -0.1802107,  0.36749935], duration: 5}"
 ```
 ## Ellie
 This is a package to run all other ellie packages
